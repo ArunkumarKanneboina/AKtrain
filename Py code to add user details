@@ -1,0 +1,5 @@
+def add_user_email(email) :
+try:
+cursor.execute("INSERT INTO X (email)VALUES(?),(email,))
+conn.commit()
+Print(f"email '{email}' added successfully."
